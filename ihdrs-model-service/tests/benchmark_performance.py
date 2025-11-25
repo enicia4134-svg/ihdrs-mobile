@@ -1,4 +1,4 @@
-# tests/becnhmark_performance.py - 性能基准测试
+# tests/becnhmark_performance.py
 #!/usr/bin/env python3
 
 import requests
